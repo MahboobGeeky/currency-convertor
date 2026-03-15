@@ -1,7 +1,6 @@
 import React, {useId} from 'react'
 import useCurrencyInfo from '../hooks/useCurrencyInfo';
 
-
 function InputBox({
     label,
     amount,
