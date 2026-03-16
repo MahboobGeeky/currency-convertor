@@ -10,5 +10,6 @@ function useCurrencyInfo(currency){
         .then(res => setData(res[currency])) // store in useState 
     }, [currency]); // dependency array
     return data
+
 }
 export default useCurrencyInfo
